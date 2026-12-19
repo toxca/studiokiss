@@ -1,0 +1,24 @@
+/*
+Theme Name: StudioKiss
+Theme URI: https://github.com/toxca/studiokiss
+Author: StudioKiss
+Author URI: https://github.com/toxca
+Description: StudioKiss — тёплая премиальная тема WordPress для фотостудии: анимированный баннер галереи, форма заказа мероприятия с отправкой через AJAX, услуги с фильтром по категориям и пагинацией, интерьерные студии с бегущей лентой, страницы «О нас», «Галерея работ» и «Контакты». Настраивается через Customizer, демо-контент создаётся автоматически при активации.
+Version: 1.0.0
+Requires at least: 5.9
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: studiokiss
+Domain Path: /languages
+Tags: photography, portfolio, one-column, custom-menu, custom-logo, featured-images, translation-ready, wide-blocks, threaded-comments, sticky-post, block-styles
+*/
+
+/*
+ * Основные стили темы находятся в файле assets/css/main.css
+ * и подключаются в inc/setup.php (функция studiokiss_assets()).
+ *
+ * Этот файл содержит только заголовок темы, обязательный для WordPress.
+ * Не добавляйте сюда правила: для правок используйте assets/css/main.css.
+ */
